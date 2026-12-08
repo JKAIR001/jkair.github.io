@@ -139,33 +139,33 @@ http://192.168.2.7:5140/rtp/225.0.4.201:7980?fcc=123.147.117.148:15970
 http://192.168.2.7:5140/rtp/225.0.4.225:7980?fcc=123.147.117.148:15970
 #EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="河北卫视HD",group-title="卫视",河北卫视HD
 http://192.168.2.7:5140/rtp/225.0.4.174:7980?fcc=123.147.117.148:15970
-#EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="河南卫视",group-title="卫视",河南卫视
-http://192.168.2.7:5140/rtp/225.0.4.22:7980?fcc=123.147.117.148:15970
+#EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="河南卫视HD",group-title="卫视",河南卫视HD
+http://192.168.2.7:5140/rtp/225.0.4.124:7980?fcc=123.147.117.148:15970
 #EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="山东卫视HD",group-title="卫视",山东卫视HD
 http://192.168.2.7:5140/rtp/225.0.4.199:7980?fcc=123.147.117.148:15970
 #EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="安徽卫视HD",group-title="卫视",安徽卫视HD
 http://192.168.2.7:5140/rtp/225.0.4.133:7980?fcc=123.147.117.148:15970
 #EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="江西卫视HD",group-title="卫视",江西卫视HD
 http://192.168.2.7:5140/rtp/225.0.4.203:7980?fcc=123.147.117.148:15970
+#EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="湖北卫视HD",group-title="卫视",湖北卫视HD
+http://192.168.2.7:5140/rtp/225.0.4.217:7980?fcc=123.147.117.148:15970
+#EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="内蒙古卫视HD",group-title="卫视",内蒙古卫视HD
+http://192.168.2.7:5140/rtp/225.0.4.243:7980?fcc=123.147.117.148:15970
+#EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="新疆卫视HD",group-title="卫视",新疆卫视HD
+http://192.168.2.7:5140/rtp/225.0.4.60:7980?fcc=123.147.117.148:15970
+#EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="西藏卫视HD",group-title="卫视",西藏卫视HD
+http://192.168.2.7:5140/rtp/225.0.4.67:7980?fcc=123.147.117.148:15970
 #EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="陕西卫视",group-title="卫视",陕西卫视
 http://192.168.2.7:5140/rtp/225.0.4.36:7980?fcc=123.147.117.148:15970
 #EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="山西卫视",group-title="卫视",山西卫视
 http://192.168.2.7:5140/rtp/225.0.4.37:7980?fcc=123.147.117.148:15970
-#EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="湖北卫视HD",group-title="卫视",湖北卫视HD
-http://192.168.2.7:5140/rtp/225.0.4.217:7980?fcc=123.147.117.148:15970
-#EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="内蒙古卫视",group-title="卫视",内蒙古卫视
-http://192.168.2.7:5140/rtp/225.0.4.38:7980?fcc=123.147.117.148:15970
 #EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="青海卫视",group-title="卫视",青海卫视
 http://192.168.2.7:5140/rtp/225.0.4.39:7980?fcc=123.147.117.148:15970
 #EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="甘肃卫视",group-title="卫视",甘肃卫视
 http://192.168.2.7:5140/rtp/225.0.4.44:7980?fcc=123.147.117.148:15970
 #EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="宁夏卫视",group-title="卫视",宁夏卫视
 http://192.168.2.7:5140/rtp/225.0.4.41:7980?fcc=123.147.117.148:15970
-#EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="新疆卫视",group-title="卫视",新疆卫视
-http://192.168.2.7:5140/rtp/225.0.4.43:7980?fcc=123.147.117.148:15970
-#EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="西藏卫视",group-title="卫视",西藏卫视
-http://192.168.2.7:5140/rtp/225.0.4.42:7980?fcc=123.147.117.148:15970
-#EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="重庆影视",group-title="重庆",重庆影视
+#EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="重庆影视剧",group-title="重庆",重庆影视剧
 http://192.168.2.7:5140/rtp/225.0.4.192:7980?fcc=123.147.117.148:15970
 #EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="重庆新闻",group-title="重庆",重庆新闻
 http://192.168.2.7:5140/rtp/225.0.4.188:7980?fcc=123.147.117.148:15970
@@ -173,13 +173,13 @@ http://192.168.2.7:5140/rtp/225.0.4.188:7980?fcc=123.147.117.148:15970
 http://192.168.2.7:5140/rtp/225.0.4.190:7980?fcc=123.147.117.148:15970
 #EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="重庆文体娱乐",group-title="重庆",重庆文体娱乐
 http://192.168.2.7:5140/rtp/225.0.4.194:7980?fcc=123.147.117.148:15970
-#EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="重庆时尚生活",group-title="重庆",重庆时尚生活
+#EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="重庆红岩文化",group-title="重庆",重庆红岩文化
 http://192.168.2.7:5140/rtp/225.0.4.196:7980?fcc=123.147.117.148:15970
 #EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="重庆少儿",group-title="重庆",重庆少儿
 http://192.168.2.7:5140/rtp/225.0.4.191:7980?fcc=123.147.117.148:15970
 #EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="重庆新农村",group-title="重庆",重庆新农村
 http://192.168.2.7:5140/rtp/225.0.4.189:7980?fcc=123.147.117.148:15970
-#EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="重庆科教",group-title="重庆",重庆科教
+#EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="重庆红叶",group-title="重庆",重庆红叶
 http://192.168.2.7:5140/rtp/225.0.4.193:7980?fcc=123.147.117.148:15970
 #EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="重庆汽摩",group-title="重庆",重庆汽摩
 http://192.168.2.7:5140/rtp/225.0.4.195:7980?fcc=123.147.117.148:15970
