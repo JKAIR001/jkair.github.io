@@ -132,7 +132,7 @@ rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000227?
 #EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="河北卫视" tvg-logo="https://live.fanmingming.com/tv/河北卫视.png",group-title="卫视",河北卫视
 rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000341?
 #EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="河南卫视" tvg-logo="https://live.fanmingming.com/tv/河南卫视.png",group-title="卫视",河南卫视
-rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000192?
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000423?
 #EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="山东卫视" tvg-logo="https://live.fanmingming.com/tv/山东卫视.png",group-title="卫视",山东卫视
 rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000261?
 #EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="安徽卫视" tvg-logo="https://live.fanmingming.com/tv/安徽卫视.png",group-title="卫视",安徽卫视
