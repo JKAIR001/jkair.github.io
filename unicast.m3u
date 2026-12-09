@@ -167,7 +167,7 @@ rtsp://123.147.113.84:554/04000001/01000000004000000000000000000191?
 rtsp://123.147.113.84:554/04000001/01000000004000000000000000000372?
 #EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="重庆新闻" tvg-logo="https://live.fanmingming.com/tv/重庆新闻.png",group-title="重庆",重庆新闻
 rtsp://123.147.113.84:554/04000001/01000000004000000000000000000367?
-#EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="重庆社会与法" tvg-logo="https://live.fanmingming.com/tv/重庆社会与法.png",group-title="卫视",重庆社会与法
+#EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="重庆社会与法" tvg-logo="https://live.fanmingming.com/tv/重庆社会与法.png",group-title="重庆",重庆社会与法
 rtsp://123.147.113.84:554/04000001/01000000004000000000000000000375?
 #EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="重庆文体娱乐" tvg-logo="https://live.fanmingming.com/tv/重庆文体娱乐.png",group-title="重庆",重庆文体娱乐
 rtsp://123.147.113.84:554/04000001/01000000004000000000000000000370?
