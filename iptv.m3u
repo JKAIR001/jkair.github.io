@@ -145,6 +145,8 @@ http://192.168.2.7:5140/rtp/225.0.4.244:7980?fcc=123.147.117.148:15970
 http://192.168.2.7:5140/rtp/225.0.4.217:7980?fcc=123.147.117.148:15970
 #EXTINF:-1 catchup="default" catchup-source="rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000444?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="内蒙古卫视" tvg-logo="https://live.fanmingming.com/tv/内蒙古卫视.png",group-title="卫视",内蒙古卫视
 http://192.168.2.7:5140/rtp/225.0.4.243:7980?fcc=123.147.117.148:15970
+#EXTINF:-1 catchup="default" catchup-source="rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000187?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="吉林卫视" tvg-logo="https://live.fanmingming.com/tv/吉林卫视.png",group-title="卫视",吉林卫视
+http://192.168.2.7:5140/rtp/225.0.4.225:7980?fcc=123.147.117.148:15970
 #EXTINF:-1 catchup="default" catchup-source="rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000429?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="甘肃卫视" tvg-logo="https://live.fanmingming.com/tv/甘肃卫视.png",group-title="卫视",甘肃卫视
 http://192.168.2.7:5140/rtp/225.0.4.181:7980?fcc=123.147.117.148:15970
 #EXTINF:-1 catchup="default" catchup-source="rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000442?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="宁夏卫视" tvg-logo="https://live.fanmingming.com/tv/宁夏卫视.png",group-title="卫视",宁夏卫视
@@ -161,8 +163,6 @@ http://192.168.2.7:5140/rtp/225.0.4.110:7980?fcc=123.147.117.148:15970
 http://192.168.2.7:5140/rtp/225.0.4.39:7980?fcc=123.147.117.148:15970
 #EXTINF:-1 catchup="default" catchup-source="rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000179?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="山西卫视" tvg-logo="https://live.fanmingming.com/tv/山西卫视.png",group-title="卫视",山西卫视
 http://192.168.2.7:5140/rtp/225.0.4.37:7980?fcc=123.147.117.148:15970
-#EXTINF:-1 catchup="default" catchup-source="rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000187?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="吉林卫视" tvg-logo="https://live.fanmingming.com/tv/吉林卫视.png",group-title="卫视",吉林卫视
-http://192.168.2.7:5140/rtp/225.0.4.225:7980?fcc=123.147.117.148:15970
 #EXTINF:-1 catchup="default" catchup-source="rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000191?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="广西卫视" tvg-logo="https://live.fanmingming.com/tv/广西卫视.png",group-title="卫视",广西卫视
 http://192.168.2.7:5140/rtp/225.0.4.34:7980?fcc=123.147.117.148:15970
 #EXTINF:-1 catchup="default" catchup-source="rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000372?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="重庆影视" tvg-logo="https://live.fanmingming.com/tv/重庆影视.png",group-title="重庆",重庆影视
@@ -173,10 +173,8 @@ http://192.168.2.7:5140/rtp/225.0.4.188:7980?fcc=123.147.117.148:15970
 http://192.168.2.7:5140/rtp/225.0.4.190:7980?fcc=123.147.117.148:15970
 #EXTINF:-1 catchup="default" catchup-source="rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000370?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="重庆文体娱乐" tvg-logo="https://live.fanmingming.com/tv/重庆文体娱乐.png",group-title="重庆",重庆文体娱乐
 http://192.168.2.7:5140/rtp/225.0.4.194:7980?fcc=123.147.117.148:15970
-#EXTINF:-1 tvg-name="重庆红岩文化",group-title="重庆",重庆红岩文化
+#EXTINF:-1 catchup="default" catchup-source="rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000369?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="重庆红岩文化" tvg-logo="https://live.fanmingming.com/tv/重庆红岩文化.png",group-title="重庆",重庆红岩文化
 http://192.168.2.7:5140/rtp/225.0.4.196:7980?fcc=123.147.117.148:15970
-#EXTINF:-1 catchup="default" catchup-source="rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000369?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="重庆时尚生活" tvg-logo="https://live.fanmingming.com/tv/重庆时尚生活.png",group-title="重庆",重庆时尚生活
-rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000369?
 #EXTINF:-1 catchup="default" catchup-source="rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000374?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="重庆少儿" tvg-logo="https://live.fanmingming.com/tv/重庆少儿.png",group-title="重庆",重庆少儿
 http://192.168.2.7:5140/rtp/225.0.4.191:7980?fcc=123.147.117.148:15970
 #EXTINF:-1 catchup="default" catchup-source="rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000376?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="重庆新农村" tvg-logo="https://live.fanmingming.com/tv/重庆新农村.png",group-title="重庆",重庆新农村
