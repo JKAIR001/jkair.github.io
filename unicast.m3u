@@ -145,6 +145,8 @@ rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000445?
 rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000222?
 #EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="内蒙古卫视" tvg-logo="https://live.fanmingming.com/tv/内蒙古卫视.png",group-title="卫视",内蒙古卫视
 rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000444?
+#EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="吉林卫视" tvg-logo="https://live.fanmingming.com/tv/吉林卫视.png",group-title="卫视",吉林卫视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000187?
 #EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="甘肃卫视" tvg-logo="https://live.fanmingming.com/tv/甘肃卫视.png",group-title="卫视",甘肃卫视
 rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000429?
 #EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="宁夏卫视" tvg-logo="https://live.fanmingming.com/tv/宁夏卫视.png",group-title="卫视",宁夏卫视
@@ -161,8 +163,6 @@ rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000443?
 rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000182?
 #EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="山西卫视" tvg-logo="https://live.fanmingming.com/tv/山西卫视.png",group-title="卫视",山西卫视
 rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000179?
-#EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="吉林卫视" tvg-logo="https://live.fanmingming.com/tv/吉林卫视.png",group-title="卫视",吉林卫视
-rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000187?
 #EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="广西卫视" tvg-logo="https://live.fanmingming.com/tv/广西卫视.png",group-title="卫视",广西卫视
 rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000191?
 #EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="重庆影视" tvg-logo="https://live.fanmingming.com/tv/重庆影视.png",group-title="重庆",重庆影视
