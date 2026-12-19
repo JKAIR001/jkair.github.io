@@ -1,8 +1,8 @@
 #EXTM3U x-tvg-url="https://live.fanmingming.com/e.xml"
-#EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="爱上4K" tvg-logo="https://live.fanmingming.com/tv/爱上4K.png",group-title="4K",爱上4K
-rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000391?
-#EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="CCTV4K" tvg-logo="https://live.fanmingming.com/tv/CCTV4K.png",group-title="4K",CCTV4K
-rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000447?
+#EXTINF:-1 catchup="append" catchup-source="rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000391?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="爱上4K" tvg-logo="https://live.fanmingming.com/tv/爱上4K.png",group-title="4K",爱上4K
+http://192.168.2.7:5140/rtp/225.0.4.226:7980?fcc=123.147.117.148:15970
+#EXTINF:-1 catchup="append" catchup-source="rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000447?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="CCTV4K" tvg-logo="https://live.fanmingming.com/tv/CCTV4K.png",group-title="4K",CCTV4K
+http://192.168.2.7:5140/rtp/225.0.4.136:7980?fcc=123.147.117.148:15970
 #EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="CCTV16 奥林匹克" tvg-logo="https://live.fanmingming.com/tv/CCTV16.png",group-title="4K",CCTV16 奥林匹克
 rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000448?
 #EXTINF:-1 catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="北京卫视4K 50帧" tvg-logo="https://live.fanmingming.com/tv/北京卫视4K.png",group-title="4K",北京卫视4K 50帧
