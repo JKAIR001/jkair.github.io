@@ -173,7 +173,7 @@ http://192.168.2.7:5140/rtp/225.0.4.188:7980?fcc=123.147.117.148:15970
 http://192.168.2.7:5140/rtp/225.0.4.190:7980?fcc=123.147.117.148:15970
 #EXTINF:-1 catchup="default" catchup-source="rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000370?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="重庆文体娱乐" tvg-logo="https://live.fanmingming.com/tv/重庆文体娱乐.png",group-title="重庆",重庆文体娱乐
 http://192.168.2.7:5140/rtp/225.0.4.194:7980?fcc=123.147.117.148:15970
-#EXTINF:-1 catchup="default" catchup-source="rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000369?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="重庆红岩文化" tvg-logo="https://live.fanmingming.com/tv/重庆红岩文化.png",group-title="重庆",重庆时尚生活
+#EXTINF:-1 catchup="default" catchup-source="rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000369?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="重庆红岩文化" tvg-logo="https://live.fanmingming.com/tv/重庆红岩文化.png",group-title="重庆",重庆红岩文化
 http://192.168.2.7:5140/rtp/225.0.4.196:7980?fcc=123.147.117.148:15970
 #EXTINF:-1 catchup="default" catchup-source="rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000374?playseek=${(b)yyyyMMddHHmmss:utc}-${(e)yyyyMMddHHmmss:utc}",tvg-name="重庆少儿" tvg-logo="https://live.fanmingming.com/tv/重庆少儿.png",group-title="重庆",重庆少儿
 http://192.168.2.7:5140/rtp/225.0.4.191:7980?fcc=123.147.117.148:15970
